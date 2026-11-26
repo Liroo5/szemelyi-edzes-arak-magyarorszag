@@ -1,34 +1,34 @@
-﻿hely,budapest,egy_alkalom_ft,ar_sav,berlet_alkalom,berlet_alkalmankent_ft,berlet_kedvezmeny_szazalek,ar_datuma,megjegyzes,masodlagos_forras
-Budapest VI.,igen,10000,,,,,akció 2026. nov. 15-ig,,nem
-Budapest XIV.,igen,9000,,8,8000,11,,,nem
-Budapest III.,igen,11000,,,,,,55–60 perc,nem
-Budapest III.,igen,8000,,,,,,,nem
-Budapest XI.,igen,15000,,,,,,"55 perc, gyógytornász",nem
-Budapest XIII.,igen,10000,,,,,,,nem
-Budapest XIII.,igen,11200,,10,9540,15,2026. február 1-től,"50 perc, spa-használattal",nem
-Budapest XIII.,igen,14000,,8,12000,14,,"60–90 perc, + terembelépő",nem
-Budapest XX.,igen,7000,,,,,2026-os árak,bérletben 6 500 Ft/alkalom,nem
-Budapest XXI.,igen,22000,,12,18000,18,frissítve: 2026. augusztus,+ terembelépő,nem
-Budapest XI.,igen,,5 500–7 500 Ft + 2 500 Ft belépő,,,,,,nem
-Pécs,nem,7000,,10,6000,14,,,nem
-Pécs,nem,6000,,,,,2026,,nem
-Pécs,nem,5000,,8,4375,13,,,nem
-Debrecen,nem,6000,,10,6000,0,ellenőrizve 2026. október,,igen
-Debrecen,nem,4500,,,,,2026. október,,igen
-Szeged,nem,5000,,10,4400,12,,,nem
-Szeged,nem,7800,,10,6500,17,,egyedül a teremben,nem
-Abda (Győr mellett),nem,6500,,10,5200,20,,55 perc,nem
-Székesfehérvár,nem,8000,,10,7200,10,2026. január 5-től,,nem
-Székesfehérvár,nem,3750,,10,2750,27,,,nem
-Nyíregyháza,nem,6400,,12,5333,17,,,nem
-Nyíregyháza,nem,6000,,,,,,terembérlettel,nem
-Kecskemét,nem,4500,,10,3800,16,2025. február 1-től,45 perc,nem
-Veszprém,nem,9500,,10,7500,21,,,nem
-Veszprém,nem,8000,,6,7000,13,,,nem
-Veszprém,nem,9000,,,,,,50–60 perc,nem
-Veszprém,nem,10000,,,,,,bérlettől függően 7 000 vagy 6 000 Ft,nem
-Miskolc,nem,5000,,,,,,,nem
-Szombathely,nem,6500,,8,5625,13,,,nem
-Szombathely,nem,4500,,,,,,,nem
-Szombathely,nem,,3 500–5 000 Ft,,,,,,nem
-Esztergom,nem,7000,,10,6800,3,2026. október 1-től,,nem
+﻿hely,budapest,egy_alkalom_ft,ar_sav,berlet_alkalom,berlet_alkalmankent_ft,berlet_kedvezmeny_szazalek,ar_datuma,megjegyzes,masodlagos_forras,paros_fejenkent_ft,paros_megjegyzes,kiscsoport_fejenkent_ft,kiscsoport_megjegyzes,online_alkalom_ft,online_havi_ft
+Budapest VI.,igen,10000,,8,7500,25,az oldal dátuma: 2026. november 22.,+ terembelépő,nem,,,,,,
+Budapest XIV.,igen,9000,,8,8000,11,,,nem,,,,,,
+Budapest III.,igen,11000,,,,,,55–60 perc,nem,8500,,,,,
+Budapest III.,igen,8000,,,,,,,nem,,,,,,
+Budapest XI.,igen,15000,,,,,,"55 perc, gyógytornász",nem,10000,20000 Ft a két főre,,,,
+Budapest XIII.,igen,12000,,,,,,,nem,8000,16000 Ft a két főre,,,,
+Budapest XIII.,igen,11200,,10,9540,15,2026. február 1-től,"50 perc, spa-használattal",nem,,,,,,
+Budapest XIII.,igen,14000,,8,12000,14,,"60–90 perc, + terembelépő",nem,,"8500 Ft — az oldal nem írja ki, hogy fejenként vagy a két főre értendő",7000,"1–3 fő, heti 1–2 alkalommal, + terembelépő",,
+Budapest XX.,igen,7000,,,,,az oldal dátuma: 2026. október 14.,45 perc; bérletben 6 500 Ft/alkalom,nem,5000,,,,,
+Budapest XXI.,igen,22000,,12,18000,18,frissítve: 2026. augusztus,+ terembelépő,nem,,,,,,
+Budapest XI.,igen,,5 500–7 500 Ft + 2 500 Ft belépő,,,,,,nem,,,,,,
+Pécs,nem,7000,,10,6000,14,,,nem,6000,,4500,3 főtől,,12000
+Pécs,nem,6000,,,,,2026,,nem,,,,,,
+Pécs,nem,5000,,8,4375,13,,,nem,,,,,,
+Debrecen,nem,6000,,10,6000,0,ellenőrizve 2026. október,,igen,,,,,,
+Debrecen,nem,4500,,,,,2026. október,,igen,,,,,,
+Szeged,nem,5000,,10,4400,12,,,nem,,,,,,
+Szeged,nem,7800,,10,6500,17,,egyedül a teremben,nem,5000,"10000 Ft a két főre; itt az egyéni edzésnek két ára van: 7 800 Ft, ha egyedül vagy a teremben, és 5 000 Ft, ha más is edz ott",,,,
+Abda (Győr mellett),nem,6500,,10,5200,20,,55 perc,nem,5500,,4000,legfeljebb 3 fő,4500,
+Székesfehérvár,nem,8000,,10,7200,10,2026. január 5-től,,nem,7500,15000 Ft a két főre,,,,
+Székesfehérvár,nem,3750,,10,2750,27,,,nem,,,,,,
+Nyíregyháza,nem,6400,,12,5333,17,,,nem,,,,,,
+Nyíregyháza,nem,6000,,,,,,terembérlettel,nem,,,,,,
+Kecskemét,nem,4500,,10,3800,16,2025. február 1-től,45 perc,nem,,,,,4000,
+Veszprém,nem,9500,,10,7500,21,,,nem,7500,,,,,
+Veszprém,nem,8000,,6,7000,13,,,nem,5500,,3500,,,
+Veszprém,nem,9000,,,,,,50–60 perc,nem,,,,,,
+Veszprém,nem,10000,,,,,,bérlettől függően 7 000 vagy 6 000 Ft,nem,,,6000,3 fő,,
+Miskolc,nem,5000,,,,,,,nem,,,,,,
+Szombathely,nem,6500,,8,5625,13,,,nem,,,,,,
+Szombathely,nem,4500,,,,,,,nem,,,,,,
+Szombathely,nem,,3 500–5 000 Ft,,,,,,nem,,,,,,
+Esztergom,nem,7000,,10,6800,3,2026. október 1-től,,nem,5000,,4500,3–4 fő,,
